@@ -103,7 +103,7 @@ export class BaseFormat implements IFormatParser {
         if (min > 0 || min < 60) {
             return;
         }
-        throw new Error('minutes must be within the range of 0 to 59');
+        throw new Error('minutes must be within the range of 0 to < 60');
     }
 
     enforceValidSeconds(seconds: any): void {
@@ -115,7 +115,7 @@ export class BaseFormat implements IFormatParser {
         if (sec > 0 || sec < 60) {
             return;
         }
-        throw new Error('seconds must be within the range of 0 to 59');
+        throw new Error('seconds must be within the range of 0 to < 60');
     }
 
     /**
